@@ -10,8 +10,9 @@ https://github.com/AstunTechnology/osmmloader/
 A very simple OS MasterMap loader written in Python that makes use of [OGR 1.8](http://www.gdal.org/ogr/). Source data can be in GML or GZip (.gz) format and can be output to any of the [formats supported by OGR](http://www.gdal.org/ogr/ogr_formats.html).
 
 * **OS MasterMap** - Large scale topographic data for GB (building outlines, curb lines, boundaries etc.)
-* **GML (Geographic Markup Language)** - XML grammar for expressing features and geometry
+* **GML (Geographic Markup Language)** - XML grammar for expressing features and geometry (open standard)
 * **OGR** - Library and utilities for reading and writing vector data (it's awesome)
+* **Python** - Dynamic programming language (also awesome)
 
 ## Why? ##
 
@@ -24,7 +25,7 @@ A very simple OS MasterMap loader written in Python that makes use of [OGR 1.8](
 
 * Read GZ or GML
 * Manipulate it
-  * Make life easy on OGR (expose the fid, define output schema)
+  * Make life easy on OGR (expose the fid, update SRS, define output schema)
   * Some 'value add' (profiles for specific use cases or software)
 * Have OGR do the loading (broad format support)
 
@@ -50,4 +51,6 @@ Total time **40 hours** for national cover :)
 
 * Change of name to OS GML Loader (or something equally catchy)
 * VectorMap Local - already done but needs some testing
+* Classification of features
 * Change only Updates
+* Repository of styles for rendering (SLD, Mapfile etc.)
