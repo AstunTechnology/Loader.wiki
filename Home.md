@@ -1,5 +1,7 @@
-Welcome to the osmmloader wiki!
-
 ## Quantum GIS ##
 
-Saber at Faunalia UK (http://www.faunalia.co.uk) has put together a QGIS plugin that provides a UI to the loader which is available here: http://moses.faunalia.co.uk/qgis/plugins/plugins.xml
+Saber and Pete at Faunalia UK (http://www.faunalia.co.uk) has put together a QGIS plugin that provides a UI to the loader which is available here: http://moses.faunalia.co.uk/qgis/plugins/plugins.xml. It currently supports output in ESRI Shapefile format with some QGIS specific attributes to make rendering labels simple.
+
+## w3g Talk 2011-09-20 ##
+
+A brief [[talk at w3g]] unconference in Nottingham prior to the AGI Conference.
