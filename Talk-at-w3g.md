@@ -9,9 +9,9 @@ https://github.com/AstunTechnology/osmmloader/
 
 A very simple OS MasterMap loader written in Python that makes use of [OGR 1.8](http://www.gdal.org/ogr/). Source data can be in GML or GZip (.gz) format and can be output to any of the [formats supported by OGR](http://www.gdal.org/ogr/ogr_formats.html).
 
-* *OS MasterMap* - Large scale topographic data for GB (building outlines, curb lines, boundaries etc.)
-* *GML (Geographic Markup Language)* - XML grammar for expressing features and geometry
-* *OGR* - Library and utilities for reading and writing vector data (it's awesome)
+* **OS MasterMap** - Large scale topographic data for GB (building outlines, curb lines, boundaries etc.)
+* **GML (Geographic Markup Language)** - XML grammar for expressing features and geometry
+* **OGR** - Library and utilities for reading and writing vector data (it's awesome)
 
 ## Why? ##
 
@@ -30,7 +30,7 @@ A very simple OS MasterMap loader written in Python that makes use of [OGR 1.8](
 
 ## Who? ##
 
-* Astun Tech - several clients inc. Eden, Surrey Heath, DORIC Partnership etc.
+* Astun Technology - several clients inc. Eden, Surrey Heath, DORIC Partnership etc.
 * Fanulaia's QGIS Plugin
 * Ordnance Survey
 * GeoPlace
@@ -44,7 +44,7 @@ Tim Martin at Ordnance Survey loaded:
 * Using OGR PGDump driver to output SQL
 * Loaded SQL into PostgreSQL via psql utility
 
-Total time 40 hours for national cover :)
+Total time **40 hours** for national cover :)
 
 ## What's next? ##
 
