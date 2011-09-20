@@ -4,4 +4,4 @@ Saber and Pete at Faunalia UK (http://www.faunalia.co.uk) has put together a QGI
 
 ## w3g Talk 2011-09-20 ##
 
-A brief [[talk at w3g]] unconference in Nottingham prior to the AGI Conference by "@_walkermatt":http://twitter.com/_walkermatt.
+A brief [[talk at w3g]] unconference in Nottingham prior to the AGI Conference by [@_walkermatt](http://twitter.com/_walkermatt).
