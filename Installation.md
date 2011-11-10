@@ -13,3 +13,4 @@ Once the following has been installed you should have everything required to run
 2. Open the OSGeo4W Shell by choosing Start > Programs > OSGeo4W > OSGeo4W > OSGeo4W Shell
 3. Navigate to the python folder of the loader (if you've downloaded the loader to C:\Temp\osmmloader the `cd C:\Temp\osmmloader\python`)
 4. Run the loader by entering the following command `C:\python27\python osmmloader.py osmmloader.config`
+5. If something goes wrong or you're not sure what's going on try running in debug mode by entering: `C:\python27\python osmmloader.py osmmloader.config debug=True`. Debug mode prints out more information as the loader runs and will leave the temporary files it creates.
