@@ -8,6 +8,7 @@
   3. On the Select Packages page expand Commandline_Utilities and Select gdal (1.8.x ) from the list
 
 Once the following has been installed you should have everything required to run the loader. To run the loader:
+
 1. First configure the loader by editing osmmloader.config in a text editor (see [Configuration Examples]), you may need to provide the full path to Python in the `prep_cmd`, changing `prep_cmd=python ...` to `prep_cmd=C:\python27\python ...`
 2. Open the OSGeo4W Shell by choosing Start > Programs > OSGeo4W > OSGeo4W > OSGeo4W Shell
 3. Navigate to the python folder of the loader (if you've downloaded the loader to C:\Temp\osmmloader the `cd C:\Temp\osmmloader\python`)
