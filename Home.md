@@ -1,3 +1,7 @@
+## [[Installation]] ##
+
+Details of the how to install the loader on Windows including it's dependencies.
+
 ## [[Configuration Examples]] ##
 
 Examples of how to configure the loader to support different output formats and datasets.
