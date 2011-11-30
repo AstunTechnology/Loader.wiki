@@ -13,3 +13,7 @@ Saber and Pete at Faunalia UK (http://www.faunalia.co.uk) has put together a QGI
 ## w3g Talk 2011-09-20 ##
 
 A brief [[talk at w3g]] unconference in Nottingham prior to the AGI Conference by [@_walkermatt](http://twitter.com/_walkermatt).
+
+## OS MasterMap National Load ##
+
+Tim Martin at the Ordnance Survey provided details of using the loader to load national cover of OS MasterMap into PostgreSQL over on the OSGeo UK mailing list: http://www.osgeo.org/pipermail//uk/2011-August/000422.html
