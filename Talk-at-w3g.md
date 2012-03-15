@@ -3,7 +3,7 @@
 Matt Walker, Astun Technology Ltd.
 @_walkermatt
 
-https://github.com/AstunTechnology/osmmloader/
+https://github.com/AstunTechnology/Loader/
 
 ## What? ##
 
