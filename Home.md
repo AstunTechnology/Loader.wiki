@@ -16,4 +16,4 @@ A brief [[talk at w3g]] unconference in Nottingham prior to the AGI Conference b
 
 ## OS MasterMap National Load ##
 
-Tim Martin at the Ordnance Survey provided details of using the loader to load national cover of OS MasterMap into PostgreSQL over on the OSGeo UK mailing list: http://www.osgeo.org/pipermail//uk/2011-August/000422.html
+Tim Martin at the Ordnance Survey provided details of using the loader to load national cover of OS MasterMap into PostgreSQL over on the OSGeo UK mailing list: http://lists.osgeo.org/pipermail/uk/2011-August/000422.html
