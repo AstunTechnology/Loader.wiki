@@ -1,17 +1,21 @@
 # Windows
 
 1. Download the ZIP file of the loader from https://github.com/AstunTechnology/Loader/downloads and extract the contents to a folder that you can remember
-1. Install Python 2.7 using the MSI Installer from http://www.python.org/getit/releases/2.7/
-2. Install LXML 2.3 for Python 2.7 using the MS Windows installer from http://pypi.python.org/pypi/lxml/2.3/
-3. Install GDAL 1.8 using the OSGeo4W Installer from http://trac.osgeo.org/osgeo4w/
+2. Install GDAL and python using the OSGeo4W Installer from http://trac.osgeo.org/osgeo4w/
   1. Download and run the OSGeo4W Installer
   2. Choose Advanced Install
-  3. On the Select Packages page expand Commandline_Utilities and Select gdal (1.8.x ) from the list
+  3. On the Select Packages page expand Commandline_Utilities and Select from the list gdal and python
+3. Install easy_install to allow you to install lxml
+  1. Download the [ez_setup.py](http://peak.telecommunity.com/dist/ez_setup.py) script
+  2. Open the OSGeo4W Shell (Start > Programs > OSGeo4W > OSGeo4W > OSGeo4W Shell)
+  3. Change to the folder that you downloaded ez_setup.py to (if you downloaded to C:\Temp then run `cd C:\Temp`)
+  4. Install easy_install by running `python ez_setup.py`
+  5. To install lxml with easy_install run `easy_install lxml==2.3`
 
 Once the following has been installed you should have everything required to run the loader. To run the loader:
 
-1. First configure the loader by editing loader.config in a text editor (see [[Configuration Examples]]), you may need to provide the full path to Python in the `prep_cmd` if python.exe is not in your `PATH`, changing `prep_cmd=python ...` to `prep_cmd=C:\\python27\\python ...`
+1. First configure the loader by editing loader.config in a text editor (see [[Configuration Examples]])
 2. Open the OSGeo4W Shell by choosing Start > Programs > OSGeo4W > OSGeo4W > OSGeo4W Shell
 3. Navigate to the python folder of the loader (if you've extracted the loader to C:\Temp\Loader then `cd C:\Temp\Loader\python`)
-4. Run the loader by entering the following command `C:\python27\python loader.py loader.config`
-5. If something goes wrong or you're not sure what's going on try running in debug mode by entering: `C:\python27\python loader.py loader.config debug=True`. Debug mode prints out more information as the loader runs and will leave the temporary files it creates.
+4. Run the loader by running `python loader.py loader.config`
+5. If something goes wrong or you're not sure what's going on try running in debug mode by running: `python loader.py loader.config debug=True`. Debug mode prints out more information as the loader runs and will leave the temporary files it creates.
