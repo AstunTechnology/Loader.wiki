@@ -1,6 +1,6 @@
 # Windows
 
-1. Download the ZIP file of the loader from https://github.com/AstunTechnology/Loader/downloads and extract the contents to a folder that you can remember
+1. Download the ZIP file of Loader from https://github.com/AstunTechnology/Loader/archive/master.zip and extract the contents to a folder that you can remember
 2. Install GDAL and python using the OSGeo4W Installer from http://trac.osgeo.org/osgeo4w/
   1. Download and run the OSGeo4W Installer
   2. Choose Advanced Install
@@ -12,7 +12,7 @@
   4. Install easy_install by running `python ez_setup.py`
   5. To install lxml with easy_install run `easy_install lxml==2.3`
 
-Once the following has been installed you should have everything required to run the loader. To run the loader:
+Once the above has been installed you should have everything required to run the loader. To run the loader:
 
 1. First configure the loader by editing loader.config in a text editor (see [[Configuration Examples]])
 2. Open the OSGeo4W Shell by choosing Start > Programs > OSGeo4W > OSGeo4W > OSGeo4W Shell
