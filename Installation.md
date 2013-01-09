@@ -19,3 +19,9 @@ Once the above has been installed you should have everything required to run the
 3. Navigate to the python folder of the loader (if you've extracted the loader to C:\Temp\Loader then `cd C:\Temp\Loader\python`)
 4. Run the loader by running `python loader.py loader.config`
 5. If something goes wrong or you're not sure what's going on try running in debug mode by running: `python loader.py loader.config debug=True`. Debug mode prints out more information as the loader runs and will leave the temporary files it creates.
+
+----
+
+## Running Loader from a batch file on Window
+
+If you want to automate the process of running Loader in a batch file then [Gist #4492765](https://gist.github.com/4492765) may help.
