@@ -6,10 +6,10 @@
   2. Choose Advanced Install
   3. On the Select Packages page expand Commandline_Utilities and Select from the list gdal and python
 3. Install easy_install to allow you to install lxml
-  1. Download the [ez_setup.py](http://peak.telecommunity.com/dist/ez_setup.py) script
+  1. Download the [python-distribute distribute_setup.py](http://python-distribute.org/distribute_setup.py) script
   2. Open the OSGeo4W Shell (Start > Programs > OSGeo4W > OSGeo4W > OSGeo4W Shell)
-  3. Change to the folder that you downloaded ez_setup.py to (if you downloaded to C:\Temp then run `cd C:\Temp`)
-  4. Install easy_install by running `python ez_setup.py`
+  3. Change to the folder that you downloaded distribute_setup.py to (if you downloaded to C:\Temp then run `cd C:\Temp`)
+  4. Install easy_install by running `python distribute_setup.py`
   5. To install lxml with easy_install run `easy_install lxml==2.3`
 
 Once the above has been installed you should have everything required to run the loader. To run the loader:
