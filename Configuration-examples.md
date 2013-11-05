@@ -14,17 +14,6 @@ To output data in Shapefile format you will want to specify ESRI Shapefile in th
     # specific attributes for displaying labels
     gfs_file=../gfs/osmm_topo_shape_qgis.gfs
 
-
-## Output to MapInfo TAB ##
-
-To output data in MapInfo TAB format you simply need to specify MapInfo File as the format in the OGR command:
-
-    # Specify MapInfo File as the output format
-    # and use the $output_dir token to specify the folder that the Shapefiles will be written to
-    ogr_cmd=ogr2ogr -append -skipfailures -f "MapInfo File" $output_dir/$base_file_name $file_path
-
-*Note*: OGR does not support updating / appending to MapInfo TAB files so you may want to use the $base_file_name to specify a folder in which to write the output for each source file as shown above. The individual tables can then be stitched together for display using a seamless table.
-
 ## VectorMap Local to PostgreSQL/PostGIS ##
 
 Currently there is basic support for loading OS VectorMap Local with no value add. To load VectorMap Local you need to specify a suitable prep_cmd to prepare the GML for loading specify a suitable gfs file:
@@ -49,6 +38,16 @@ The preperation involves:
 
 * Splitting out the various features that relate to the main BasicLandPropertyUnit and Street tables into standalone tables with either UPRN or USRN columns to allow them to be joined, only the BasicLandPropertyUnit and Street tables have geometry
 * Converting Street geometry to MultiPoint where the first point is the start point for the Street and the second is the end point
+
+## Output to MapInfo TAB ##
+
+To output data in MapInfo TAB format you simply need to specify MapInfo File as the format in the OGR command:
+
+    # Specify MapInfo File as the output format
+    # and use the $output_dir token to specify the folder that the Shapefiles will be written to
+    ogr_cmd=ogr2ogr -append -skipfailures -f "MapInfo File" $output_dir/$base_file_name $file_path
+
+*Note*: OGR does not support updating / appending to MapInfo TAB files so you may want to use the $base_file_name to specify a folder in which to write the output for each source file as shown above. The individual tables can then be stitched together for display using a seamless table.
 
 ## Paths on Windows ##
 
