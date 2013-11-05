@@ -32,8 +32,23 @@ Currently there is basic support for loading OS VectorMap Local with no value ad
     # Use the basic GML preperation routine
     prep_cmd=python prepgml4ogr.py $file_path prep_osgml.prep_vml
 
-    # Do not specify a .gfs file - let OGR create one for VectorMap Local
+    # Use the specific VML gfs file tailored to loading into PostgreSQL
     gfs_file=../gfs/vml_postgres.gfs
+
+## AddressBase Premium to PostgreSQL/PostGIS ##
+
+In order to load Ordnance Survey AddressBase Premium data you must use the appropriate prep command to prepare the data for loading and associated gfs file:
+
+    # Use the OS AddressBase Premium preperation logic
+    prep_cmd=python prepgml4ogr.py $file_path prep_osgml.prep_addressbase_premium
+
+    # OS AddressBase Premium gfs file to specify appropriate schema for the data
+    gfs_file=../gfs/addressbase_premium.gfs
+
+The preperation involves:
+
+* Splitting out the various features that relate to the main BasicLandPropertyUnit and Street tables into standalone tables with either UPRN or USRN columns to allow them to be joined, only the BasicLandPropertyUnit and Street tables have geometry
+* Converting Street geometry to MultiPoint where the first point is the start point for the Street and the second is the end point
 
 ## Paths on Windows ##
 
