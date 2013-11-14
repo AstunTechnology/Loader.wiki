@@ -18,7 +18,7 @@ To output data in Shapefile format you will want to specify ESRI Shapefile in th
 
 Currently there is basic support for loading OS VectorMap Local with no value add. To load VectorMap Local you need to specify a suitable prep_cmd to prepare the GML for loading specify a suitable gfs file:
 
-    # Use the basic GML preperation routine
+    # Use the basic GML preparation routine
     prep_cmd=python prepgml4ogr.py $file_path prep_osgml.prep_vml
 
     # Use the specific VML gfs file tailored to loading into PostgreSQL
@@ -28,13 +28,13 @@ Currently there is basic support for loading OS VectorMap Local with no value ad
 
 In order to load Ordnance Survey AddressBase Premium data you must use the appropriate prep command to prepare the data for loading and associated gfs file:
 
-    # Use the OS AddressBase Premium preperation logic
+    # Use the OS AddressBase Premium preparation logic
     prep_cmd=python prepgml4ogr.py $file_path prep_osgml.prep_addressbase_premium
 
     # OS AddressBase Premium gfs file to specify appropriate schema for the data
     gfs_file=../gfs/addressbase_premium.gfs
 
-The preperation involves:
+The preparation involves:
 
 * Splitting out the various features that relate to the main BasicLandPropertyUnit and Street tables into standalone tables with either UPRN or USRN columns to allow them to be joined, only the BasicLandPropertyUnit and Street tables have geometry
 * Converting Street geometry to MultiPoint where the first point is the start point for the Street and the second is the end point
