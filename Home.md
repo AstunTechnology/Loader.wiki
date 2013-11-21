@@ -1,14 +1,26 @@
 ## [[Installation]] ##
 
-Details of the how to install the loader on Windows including it's dependencies.
+Details of the how to install Loader on Windows including it's dependencies.
 
 ## [[Configuration Examples]] ##
 
-Examples of how to configure the loader to support different output formats and datasets.
+Examples of how to configure Loader to support different output formats and datasets.
 
-## Quantum GIS ##
+## QGIS Plugin ##
 
-Saber and Pete at Faunalia UK (http://www.faunalia.co.uk) have put together a QGIS plugin that provides a UI to the loader which is available here: http://moses.faunalia.co.uk/qgis/plugins/plugins.xml. It currently supports output in ESRI Shapefile format with some QGIS specific attributes to make rendering labels simple.
+Saber and Pete at [Lutra](www.lutraconsulting.co.uk/) have put together a [QGIS](http://qgis.org) plugin that provides a UI to Loader which is available here: www.lutraconsulting.co.uk/resources/ostranslator together with QGIS compatible styling. It currently supports output in ESRI Shapefile format with some QGIS specific attributes to make rendering labels simple.
+
+## Styling ##
+
+Once you've loaded the data via Loader you may want to render it in something like QGIS or MapServer.
+
+### QGIS Styles ###
+
+The [Lutra OS Translator page](www.lutraconsulting.co.uk/resources/ostranslator) includes links to QGIS styles for OS MasterMap compatible with the plugin. The [QGIS-UK/Style](https://github.com/QGIS-UK/Styles) repository contains QGIS styles for OS MasterMap and OS VectorMap Local.
+
+### MapServer ###
+
+A sample MapServer mapfile for OS MasterMap is in the extras directory of the main Loader repository.
 
 ## w3g Talk 2011-09-20 ##
 
@@ -16,4 +28,4 @@ A brief [[talk at w3g]] unconference in Nottingham prior to the AGI Conference b
 
 ## OS MasterMap National Load ##
 
-Tim Martin at the Ordnance Survey provided details of using the loader to load national cover of OS MasterMap into PostgreSQL over on the OSGeo UK mailing list: http://lists.osgeo.org/pipermail/uk/2011-August/000422.html
+Tim Martin at the Ordnance Survey provided details of using Loader to load national cover of OS MasterMap into PostgreSQL over on the OSGeo UK mailing list: http://lists.osgeo.org/pipermail/uk/2011-August/000422.html
