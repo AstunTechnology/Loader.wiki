@@ -24,6 +24,20 @@ Currently there is basic support for loading OS VectorMap Local with no value ad
     # Use the specific VML gfs file tailored to loading into PostgreSQL
     gfs_file=../gfs/vml_postgres.gfs
 
+## Ordnance Survey ITN to PostgreSQL/PostGIS ##
+
+Currently there is basic support for loading OS ITN. The basic feature types (tables) are loaded including lookup tables such as Road and RoadNodeInformation.
+
+    # In order to successfully load the lookup tables which do not have
+    # geometry the config option PG_LIST_ALL_TABLES must be set
+    ogr_cmd=ogr2ogr --config PG_LIST_ALL_TABLES YES --config GML_EXPOSE_FID NO -append -skipfailures -f PostgreSQL PG:'dbname=postgis active_schema=public host=localhost user=postgres password=postgres' $file_path
+
+    # Use the ITN specific GML preparation routine
+    prep_cmd=python prepgml4ogr.py $file_path prep_osgml.prep_osmm_itn
+
+    # Use the specific ITN gfs file tailored to loading into PostgreSQL
+    gfs_file=../gfs/osmm_itn_postgres.gfs
+
 ## AddressBase Premium to PostgreSQL/PostGIS ##
 
 In order to load Ordnance Survey AddressBase Premium data you must use the appropriate prep command to prepare the data for loading and associated gfs file:
