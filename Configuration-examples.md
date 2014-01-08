@@ -53,6 +53,16 @@ The preparation involves:
 * Splitting out the various features that relate to the main BasicLandPropertyUnit and Street tables into standalone tables with either UPRN or USRN columns to allow them to be joined, only the BasicLandPropertyUnit and Street tables have geometry
 * Converting Street geometry to MultiPoint where the first point is the start point for the Street and the second is the end point
 
+## OS MasterMap Sites Layer to PostgreSQL/PostGIS ##
+
+To load OS MasterMap Sites Layer you need to use the supplied gfs file to define the tables and their columns together with the generic prep_osgml.prep_osgml preperation class, the relevent configuration is as follows:
+
+    # Use the generic OS GML preparation logic
+    prep_cmd=python prepgml4ogr.py $file_path prep_osgml.prep_osgml
+
+    # Use the sites gfs to define the table structure
+    gfs_file=../gfs/osmm_sites_postgres.gfs
+
 ## Output to MapInfo TAB ##
 
 To output data in MapInfo TAB format you simply need to specify MapInfo File as the format in the OGR command:
