@@ -1,6 +1,6 @@
 ## [[Installation]] ##
 
-Details of the how to install Loader on Windows including it's dependencies.
+Details of the how to install Loader on Windows including its dependencies.
 
 ## [[Configuration Examples]] ##
 
