@@ -63,6 +63,13 @@ To load OS MasterMap Sites Layer you need to use the supplied gfs file to define
     # Use the sites gfs to define the table structure
     gfs_file=../gfs/osmm_sites_postgres.gfs
 
+## Police Neighbourhood Crime Boundaries to PostgreSQL/PostGIS ##
+
+You can download the latest zip file of Police Neighbourhood Crime Boundaries from [http://data.police.uk/data/kmls/](http://data.police.uk/data/kmls/). To load it, extract the zip file contents and set up a suitable config file for your output data or database. The following command will generate attribute data for the neighbourhood name (=name) and forcename (=description):
+
+    # Use the basic GML preparation routine
+    prep_cmd=python prepgml4ogr.py $file_path prep_policekml.prep_kml
+
 ## Output to MapInfo TAB ##
 
 To output data in MapInfo TAB format you simply need to specify MapInfo File as the format in the OGR command:
