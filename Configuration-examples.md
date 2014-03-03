@@ -63,6 +63,22 @@ To load OS MasterMap Sites Layer you need to use the supplied gfs file to define
     # Use the sites gfs to define the table structure
     gfs_file=../gfs/osmm_sites_postgres.gfs
 
+## OS MasterMap Networks Water Layer ##
+
+OS MasterMap Networks – Water Layer is a digital representation of the watercourses in Great Britain as a series of links and nodes that create a network.
+
+    # Use specific prep_osmm_water logic in prep_osgml.py
+    prep_cmd=python prepgml4ogr.py $file_path prep_osgml.prep_osmm_water
+
+    # Use the water layerwater layer  gfs with the required attributes and geometry types
+    gfs_file=../gfs/osmm_water_postgres.gfs
+
+Notes:
+
+* Supports 3D geometry for WatercourseLink features when loaded into a format that supports 3D such as PostGIS
+* Includes start / end node attributes on WatercourseLink features to allow links and nodes to be related
+* Certain attributes make use of GML code lists requiring a value be looked up in an external code list via a URL. Loader currently does not support fetching the remote code lists but instead attempts to derive a suitable value from the fragment of the URL
+
 ## Police Neighbourhood Crime Boundaries to PostgreSQL/PostGIS ##
 
 You can download the latest zip file of Police Neighbourhood Crime Boundaries from [http://data.police.uk/data/kmls/](http://data.police.uk/data/kmls/). To load it, extract the zip file contents and set up a suitable config file for your output data or database. The following command will generate attribute data for the neighbourhood name (=name) and forcename (=description):
