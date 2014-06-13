@@ -34,6 +34,10 @@ Currently there is basic support for loading OS VectorMap Local with no value ad
     # Use the specific VML gfs file tailored to loading into PostgreSQL
     gfs_file=../gfs/vml_postgres.gfs
 
+The loaded data is compatible with the [Ordnance Survey VML QGIS styles](https://github.com/OrdnanceSurvey/OS-VectorMap-Local-stylesheets/tree/master/GML%20stylesheets/QGIS%20stylesheets%20(QML)).
+
+![OS VML styled with QGIS styles](https://pbs.twimg.com/media/BoQuVVtCAAEpKkR.png:medium)
+
 ## Ordnance Survey ITN to PostgreSQL/PostGIS ##
 
 Currently there is basic support for loading OS ITN. The basic feature types (tables) are loaded including lookup tables such as Road and RoadNodeInformation.
