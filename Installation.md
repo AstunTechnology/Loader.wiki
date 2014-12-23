@@ -1,16 +1,17 @@
 # Windows
 
-1. Download the ZIP file of Loader from https://github.com/AstunTechnology/Loader/archive/master.zip and extract the contents to a folder that you can remember
-2. Install GDAL and python using the OSGeo4W Installer from http://trac.osgeo.org/osgeo4w/
+1. Download the ZIP file of Loader from [https://github.com/AstunTechnology/Loader/archive/master.zip](https://github.com/AstunTechnology/Loader/archive/master.zip) and extract the contents to a folder
+2. Install GDAL and Python using the OSGeo4W Installer from http://trac.osgeo.org/osgeo4w/
   1. Download and run the OSGeo4W Installer
   2. Choose Advanced Install
   3. On the Select Packages page expand Commandline_Utilities and Select from the list gdal and python
-3. Install easy_install to allow you to install lxml
-  1. Download the [python-distribute distribute_setup.py](http://python-distribute.org/distribute_setup.py) script
-  2. Open the OSGeo4W Shell (Start > Programs > OSGeo4W > OSGeo4W > OSGeo4W Shell)
-  3. Change to the folder that you downloaded distribute_setup.py to (if you downloaded to C:\Temp then run `cd C:\Temp`)
-  4. Install easy_install by running `python distribute_setup.py`
-  5. To install lxml with easy_install run `easy_install lxml==2.3`
+3. Install `pip` to allow you to install `lxml`
+    * Python 2.7.9 and later (on the python2 series), and Python 3.4 and later include pip by default, so you may have pip already, if you don't see the pip usage message when you run `pip` from the OSGeo4W Shell then install it as follows:
+        1. Download the script [get-pip.py](https://bootstrap.pypa.io/get-pip.py) as detailed in the [pip documentation](https://pip.pypa.io/en/latest/installing.html)
+        2. Open the OSGeo4W Shell (Start > Programs > OSGeo4W > OSGeo4W > OSGeo4W Shell)
+        3. Change to the folder that you downloaded `get-pip.py` to (if you downloaded to C:\Temp then run `cd C:\Temp`)
+        4. Install `pip` by running `python get-pip.py`
+        5. To install `lxml` run `pip install lxml`
 
 Once the above has been installed you should have everything required to run the loader. To run the loader:
 
