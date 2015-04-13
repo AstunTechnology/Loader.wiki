@@ -32,7 +32,7 @@ A very simple OS MasterMap loader written in Python that makes use of [OGR 1.8](
 ## Who? ##
 
 * Astun Technology - several clients inc. Eden, Surrey Heath, DORIC Partnership etc.
-* Fanulaia's QGIS Plugin
+* Faunalia's QGIS Plugin
 * Ordnance Survey
 * GeoPlace
 
