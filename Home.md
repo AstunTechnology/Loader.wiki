@@ -14,11 +14,13 @@ Saber and Pete at [Lutra](www.lutraconsulting.co.uk/) have put together a [QGIS]
 
 Once you've loaded the data via Loader you may want to render it in something like QGIS or MapServer.
 
+The [Ordnance Survey/OSMM-Topography-Layer-stylesheet] (https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer for QGIS, MapServer & ESRI.
+
 ### QGIS Styles ###
 
 The [Lutra OS Translator page](www.lutraconsulting.co.uk/resources/ostranslator) includes links to QGIS styles for OS MasterMap compatible with the plugin. 
 The [QGIS-UK/Style](https://github.com/QGIS-UK/Styles) repository contains QGIS styles for OS MasterMap and OS VectorMap Local.
-The [Ordnance Survey/OSMM-Topography-Layer-stylesheet] (https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer
+
 
 ### MapServer ###
 
