@@ -18,7 +18,7 @@ Once you've loaded the data via Loader you may want to render it in something li
 
 The [Lutra OS Translator page](www.lutraconsulting.co.uk/resources/ostranslator) includes links to QGIS styles for OS MasterMap compatible with the plugin. 
 The [QGIS-UK/Style](https://github.com/QGIS-UK/Styles) repository contains QGIS styles for OS MasterMap and OS VectorMap Local.
-The [Ordnance Survey/OSMM-Topography-Layer-stylesheet] (https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) contains style sheets for OS MasterMap Topography Layer
+The [Ordnance Survey/OSMM-Topography-Layer-stylesheet] (https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer
 
 ### MapServer ###
 
