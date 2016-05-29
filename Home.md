@@ -16,8 +16,7 @@ Once you've loaded the data via Loader you may want to render it in something li
 
 The [Ordnance Survey/OSMM-Topography-Layer-stylesheet] (https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer for QGIS, MapServer & ESRI.
 
-Other style sheets can be found here [https://www.ordnancesurvey.co.uk/resources/carto-design/cartographic-stylesheets.html} (https://www.ordnancesurvey.co.uk/resources/carto-design/cartographic-stylesheets.html)
-
+Other style sheets can be found here https://www.ordnancesurvey.co.uk/resources/carto-design/cartographic-stylesheets.html
 ### QGIS Styles ###
 
 The [Lutra OS Translator page](www.lutraconsulting.co.uk/resources/ostranslator) includes links to QGIS styles for OS MasterMap compatible with the plugin. 
