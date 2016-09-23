@@ -97,13 +97,13 @@ Notes:
 
 > The most detailed street-level open data vector mapping product available, OS Open Map – Local is a great backdrop over which to display and analyse your data. - https://www.ordnancesurvey.co.uk/business-and-government/products/os-open-map-local.html
 
-A relatively simple dataset that requires no preparation logic before loading with `ogr2ogr`. The attributes found in `gfs/openmap.gfs` match those found in the sample Shapefiles so that the OS supplied QGIS styles are able to be used unchanged. Sample config:
+A relatively simple dataset that requires no preparation logic before loading with `ogr2ogr`. The attributes found in `gfs/osopenmap.gfs` match those found in the sample Shapefiles so that the OS supplied QGIS styles are able to be used unchanged. Sample config:
 
     # Leave the prep_cmd unset
     prep_cmd=
 
     # Specify the OS Open Map - Local gfs with the required attributes and geometry types
-    gfs_file=../gfs/openmap.gfs
+    gfs_file=../gfs/osopenmap.gfs
 
 ## Police Neighbourhood Crime Boundaries to PostgreSQL/PostGIS ##
 
