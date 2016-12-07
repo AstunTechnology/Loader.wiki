@@ -10,7 +10,7 @@ The [Ordnance Survey/OSMM Topography Layer stylesheet] (https://github.com/Ordna
 
 We have successfully loaded schema version 9 data. No changes are required to Loafer to support schema version 9.
 
-Below is a screen shot of OS OSMM Topography Layer (schema version 9) in QGIS.
+Below is a screen shot of OSMM Topography Layer (schema version 9) in QGIS.
 ![screen shot of OSMM Topography layer in QGIS](https://github.com/AstunTechnology/Loader/blob/master/docs/QGIS.JPG)
 
 #### MapServer ####
