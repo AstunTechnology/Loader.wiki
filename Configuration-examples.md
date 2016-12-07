@@ -1,4 +1,22 @@
-## Output OS MasterMap Topo to ESRI Shapefile with QGIS attributes ##
+## OS MasterMap Topo ##
+
+### Styling ###
+
+Once you've loaded the data via Loader you may want to render it in something like QGIS or MapServer.
+
+The [Ordnance Survey/OSMM-Topography-Layer-stylesheet] (https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer for QGIS, MapServer & ESRI.
+
+Other style sheets can be found here https://www.ordnancesurvey.co.uk/resources/carto-design/cartographic-stylesheets.html
+
+### MapServer ###
+
+A sample MapServer mapfile for OS MasterMap is in the extras directory of the main Loader repository.
+
+### OS MasterMap National Load ###
+
+Tim Martin at the Ordnance Survey provided details of using Loader to load national cover of OS MasterMap into PostgreSQL over on the OSGeo UK mailing list: http://lists.osgeo.org/pipermail/uk/2011-August/000422.html
+
+### Output OS MasterMap Topo to ESRI Shapefile with QGIS attributes ###
 
 To output data in Shapefile format you will want to specify ESRI Shapefile in the OGR command and if loading OS MasterMap there is an alternative prep_cmd to prepare the data and an accompanying gfs file to specify attributes and their names:
 
