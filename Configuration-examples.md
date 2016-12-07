@@ -2,13 +2,15 @@
 
 ### Styling ###
 
-Once you've loaded the data via Loader you may want to render it in something like QGIS or MapServer.
+#### OS MasterMap Topo in PostgreSQL ####
 
-The [Ordnance Survey/OSMM-Topography-Layer-stylesheet] (https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer for QGIS, MapServer & ESRI.
+Once you've loaded the data viainto PostgreSQL you may want to render it in something like QGIS or MapServer.
 
-Other style sheets can be found here https://www.ordnancesurvey.co.uk/resources/carto-design/cartographic-stylesheets.html
+The [Ordnance Survey/OSMM Topography Layer stylesheet] (https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer for QGIS, MapServer & ESRI. In order to used the above stylesheets it is necessary to run some SQL on the database. This SQL is included in the Ordnance Survey/OSMM Topography Layer stylesheet repository. The Getting Started Guide will help you apply the SQL and S=stylesheets to your data. There is SQL and stylesheets for both schema version 7 and version 9.
 
-### MapServer ###
+We have successfully loaded schema version 9 data. No changes are required to Loafer to support schema version 9.
+
+#### MapServer ####
 
 A sample MapServer mapfile for OS MasterMap is in the extras directory of the main Loader repository.
 
