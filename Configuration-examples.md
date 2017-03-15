@@ -4,18 +4,16 @@
 
 #### OS MasterMap Topo in PostgreSQL ####
 
-Once you've loaded the data into PostgreSQL you may want to render it in something like QGIS or MapServer.
+Once you've loaded the data into PostgreSQL you may want to render it in something like QGIS, GeoServer or MapServer.
 
-The [Ordnance Survey/OSMM Topography Layer stylesheet] (https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer for QGIS, MapServer & ESRI. In order to used the above stylesheets it is necessary to run some SQL on the database. This SQL is included in the Ordnance Survey/OSMM Topography Layer stylesheet repository. The Getting Started Guide will help you apply the SQL and stylesheets to your data. There is SQL and stylesheets for both schema version 7 and version 9.
-
-We have successfully loaded schema version 9 data. No changes are required to Loader to support schema version 9.
+The [Ordnance Survey/OSMM Topography Layer stylesheet](https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer for QGIS, GeoServer & ESRI. As of OSMM Topo v9 Loader now pre-populates `style_code` and `style_description` columns during load with the values required by the OS styling avoiding the need to run the OS SQL scripts.  This allows you to skip the chapter 8: HOW TO USE THE STYLESHEETS of the [Getting Started Guide](https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets/blob/master/Getting%20Started%20Guide%20-%20Styling%20OSMM%20Topography%20Layer.pdf).
 
 Below is a screen shot of OSMM Topography Layer (schema version 9) in QGIS.
 ![screen shot of OSMM Topography layer in QGIS](https://github.com/AstunTechnology/Loader/blob/master/docs/QGIS.JPG)
 
 #### MapServer ####
 
-A sample MapServer mapfile for OS MasterMap is in the extras directory of the main Loader repository.
+A [sample MapServer mapfile for OS MasterMap](https://github.com/AstunTechnology/Loader/tree/master/extras/ordnancesurvey/osmm/topo/mapserver) is in the extras directory of the main Loader repository.
 
 ### OS MasterMap National Load ###
 
