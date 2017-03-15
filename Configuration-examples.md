@@ -6,7 +6,9 @@
 
 Once you've loaded the data into PostgreSQL you may want to render it in something like QGIS, GeoServer or MapServer.
 
-The [Ordnance Survey/OSMM Topography Layer stylesheet](https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer for QGIS, GeoServer & ESRI. As of OSMM Topo v9 Loader now pre-populates `style_code` and `style_description` columns during load with the values required by the OS styling avoiding the need to run the OS SQL scripts.  This allows you to skip the chapter 8: HOW TO USE THE STYLESHEETS of the [Getting Started Guide](https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets/blob/master/Getting%20Started%20Guide%20-%20Styling%20OSMM%20Topography%20Layer.pdf).
+The [Ordnance Survey/OSMM Topography Layer stylesheet](https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets) repository contains style sheets for OS MasterMap Topography Layer for QGIS, GeoServer & ESRI.
+
+As of OSMM Topo v9 Loader now pre-populates `style_code` and `style_description` columns during load with the values required by the OS styling avoiding the need to run the OS SQL scripts. This allows you to skip to Chapter 8: HOW TO USE THE STYLESHEETS of the [Getting Started Guide](https://github.com/OrdnanceSurvey/OSMM-Topography-Layer-stylesheets/blob/master/Getting%20Started%20Guide%20-%20Styling%20OSMM%20Topography%20Layer.pdf).
 
 Below is a screen shot of OSMM Topography Layer (schema version 9) in QGIS.
 ![screen shot of OSMM Topography layer in QGIS](https://github.com/AstunTechnology/Loader/blob/master/docs/QGIS.JPG)
