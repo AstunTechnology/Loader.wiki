@@ -52,12 +52,16 @@ To output data in Shapefile format you will want to specify ESRI Shapefile in th
 ### Config notes
 
 * `ogr_cmd`
-    * `--config PG_LIST_ALL_TABLES YES` Ensures all tables are loaded including those without geometry
-    * `--config GML_GFS_TEMPLATE $gfs_file` Specify the `.gfs` file directly (required when there is no `prep_cmd`)
+    * `--config PG_LIST_ALL_TABLES YES`
+        * Ensures all tables are loaded including those without geometry
+    * `--config GML_GFS_TEMPLATE $gfs_file`
+        * Specify the `.gfs` file directly (required when there is no `prep_cmd`)
+    * `/vsigzip/$file_path`
+        * Use the `/vsigzip/` virtual filesystem to read the compressed `.gz` files directly (as we're not doing any preparation). See [GDAL Virtual File Systems](http://gdal.org/gdal_virtual_file_systems.html) for more info.
 * `prep_cmd`
     * Currently no preparation is done, we rely on the `.gfs` file to do most of the work
 * `gfs_file`
-    * The `.gfs` file is based on the released Highways data, as structure of sample data differs from the released data the `.gfs` file may need editing to be compatible with the sample data (remove `insert|` from the `ElementPath` value
+    * The `.gfs` file is based on the released Highways data, as structure of sample data differs from the released data the `.gfs` file may need editing to be compatible with the sample data (remove `insert|` from the `ElementPath` value)
 
 ## VectorMap District to PostgreSQL/PostGIS ##
 
