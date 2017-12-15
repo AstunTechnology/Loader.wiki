@@ -37,6 +37,28 @@ To output data in Shapefile format you will want to specify ESRI Shapefile in th
     # specific attributes for displaying labels
     gfs_file=../gfs/osmm_topo_shape_qgis.gfs
 
+## Ordnance Survey OSMM Highways Network to PostgreSQL/PostGIS ##
+
+**WIP** support for loading OSMM Highways Network. The basic feature types (tables) are loaded including lookup tables.
+
+    ogr2ogr --config PG_LIST_ALL_TABLES YES --config GML_EXPOSE_FID NO --config GML_GFS_TEMPLATE $gfs_file -append -skipfailures -f PostgreSQL PG:'dbname=postgis active_schema=public host=localhost user=postgres password=postgres' /vsigzip/$file_path
+
+    # Currently don't do any prep
+    prep_cmd=
+
+    # Use the specific Highways gfs file tailored to loading into PostgreSQL
+    gfs_file=../gfs/osmm_highways_postgres.gfs
+
+### Config notes
+
+* `ogr_cmd`
+    * `--config PG_LIST_ALL_TABLES YES` Ensures all tables are loaded including those without geometry
+    * `--config GML_GFS_TEMPLATE $gfs_file` Specify the `.gfs` file directly (required when there is no `prep_cmd`)
+* `prep_cmd`
+    * Currently no preparation is done, we rely on the `.gfs` file to do most of the work
+* `gfs_file`
+    * The `.gfs` file is based on the released Highways data, as structure of sample data differs from the released data the `.gfs` file may need editing to be compatible with the sample data (remove `insert|` from the `ElementPath` value
+
 ## VectorMap District to PostgreSQL/PostGIS ##
 
 To load VectorMap District you need to specify a suitable prep_cmd to prepare the GML for loading and a corresponding gfs file:
