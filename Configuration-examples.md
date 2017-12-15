@@ -55,7 +55,8 @@ To output data in Shapefile format you will want to specify ESRI Shapefile in th
     * `--config PG_LIST_ALL_TABLES YES`
         * Ensures all tables are loaded including those without geometry
     * `--config GML_GFS_TEMPLATE $gfs_file`
-        * Specify the `.gfs` file directly (required when there is no `prep_cmd`)
+        * Specify the `.gfs` file directly (required when there is no `prep_cmd`).
+        * **Note:** [`016624f`](https://github.com/AstunTechnology/Loader/commit/016624f21039ab8a6218b7b832776c2ef9f4db35) or later is currently required to use the `--config GML_GFS_TEMPLATE $gfs_file`  option within the `ogr_cmd`.
     * `/vsigzip/$file_path`
         * Use the `/vsigzip/` virtual filesystem to read the compressed `.gz` files directly (as we're not doing any preparation). See [GDAL Virtual File Systems](http://gdal.org/gdal_virtual_file_systems.html) for more info.
 * `prep_cmd`
