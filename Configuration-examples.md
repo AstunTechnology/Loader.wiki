@@ -41,13 +41,13 @@ To output data in Shapefile format you will want to specify ESRI Shapefile in th
 
 **WIP** support for loading OSMM Highways Network. The basic feature types (tables) are loaded including lookup tables.
 
-    ogr2ogr --config PG_LIST_ALL_TABLES YES --config GML_EXPOSE_FID NO --config GML_GFS_TEMPLATE $gfs_file -append -skipfailures -f PostgreSQL PG:'dbname=postgis active_schema=public host=localhost user=postgres password=postgres' /vsigzip/$file_path
+    ogr2ogr --config PG_LIST_ALL_TABLES YES --config GML_EXPOSE_FID NO --config GML_GFS_TEMPLATE $gfs_file -append -skipfailures -f PostgreSQL PG:'dbname=postgis active_schema=public host=localhost user=postgres password=postgres' $file_path
 
-    # Currently don't do any prep
-    prep_cmd=
+    # OS Highways specific preparation
+    prep_cmd=python prepgml4ogr.py $file_path prep_osgml.prep_osmm_highways
 
     # Use the specific Highways gfs file tailored to loading into PostgreSQL
-    gfs_file=../gfs/osmm_highways_postgres.gfs
+    gfs_file=../gfs/osmm_highways_postgres_mega.gfs
 
 ### Config notes
 
@@ -57,10 +57,6 @@ To output data in Shapefile format you will want to specify ESRI Shapefile in th
     * `--config GML_GFS_TEMPLATE $gfs_file`
         * Specify the `.gfs` file directly (required when there is no `prep_cmd`).
         * **Note:** [`016624f`](https://github.com/AstunTechnology/Loader/commit/016624f21039ab8a6218b7b832776c2ef9f4db35) or later is currently required to use the `--config GML_GFS_TEMPLATE $gfs_file`  option within the `ogr_cmd`.
-    * `/vsigzip/$file_path`
-        * Use the `/vsigzip/` virtual filesystem to read the compressed `.gz` files directly (as we're not doing any preparation). See [GDAL Virtual File Systems](http://gdal.org/gdal_virtual_file_systems.html) for more info.
-* `prep_cmd`
-    * Currently no preparation is done, we rely on the `.gfs` file to do most of the work
 * `gfs_file`
     * The `.gfs` file is based on the released Highways data, as structure of sample data differs from the released data the `.gfs` file may need editing to be compatible with the sample data (remove `insert|` from the `ElementPath` value)
 
