@@ -41,7 +41,7 @@ To output data in Shapefile format you will want to specify ESRI Shapefile in th
 
 **WIP** support for loading OSMM Highways Network. The basic feature types (tables) are loaded including lookup tables.
 
-    ogr2ogr --config PG_LIST_ALL_TABLES YES --config GML_EXPOSE_FID NO --config GML_GFS_TEMPLATE $gfs_file -append -skipfailures -f PostgreSQL PG:'dbname=postgis active_schema=public host=localhost user=postgres password=postgres' $file_path
+    ogr2ogr --config PG_LIST_ALL_TABLES YES --config GML_GFS_TEMPLATE $gfs_file -append -skipfailures -f PostgreSQL PG:'dbname=postgis active_schema=public host=localhost user=postgres password=postgres' $file_path
 
     # OS Highways specific preparation
     prep_cmd=python prepgml4ogr.py $file_path prep_osgml.prep_osmm_highways
