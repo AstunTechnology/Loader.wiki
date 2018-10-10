@@ -157,6 +157,9 @@ A relatively simple dataset that requires no preparation logic before loading wi
 
 You can download the latest zip file of Police Neighbourhood Crime Boundaries from [http://data.police.uk/data/kmls/](http://data.police.uk/data/kmls/). To load it, extract the zip file contents and set up a suitable config file for your output data or database. The following command will generate attribute data for the neighbourhood name (=name) and forcename (=description):
 
+    # Load all KML files into a single table called neighbourhood in British National Grid
+    ogr_cmd=ogr2ogr -append -skipfailures -f PostgreSQL PG:'dbname=policeuk host=localhost user=postgres password=postgres' -nln neighbourhood -t_srs EPSG:27700 -s_srs EPSG:4326 $file_path
+
     # Use the basic GML preparation routine
     prep_cmd=python prepgml4ogr.py $file_path prep_policekml.prep_kml
 
